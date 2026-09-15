@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MFP Building Solutions: The Sync Selling System</title>
+<meta name="description" content="How to turn solar into a proper revenue stream, without Alex and JJ selling every job. Prepared for Matt, Alex and JJ at MFP Building Solutions by Joe Milnes, Revitk.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Turning solar into a proper revenue stream at MFP">
+<meta property="og:description" content="Prepared for Matt, Alex and JJ by Joe Milnes, Revitk.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0F1923; --black:#0B1120; --red:#E63946; --gold:#C5A572;
+  --cream:#F5F0EB; --ink:#131C26; --muted:#5A6672; --creammute:rgba(245,240,235,.72);
+  --line:rgba(197,165,114,.30); --maxw:820px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--cream); color:var(--ink);
+  font-family:"DM Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:18px; line-height:1.65; -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%; height:auto; display:block}
+h1,h2,h3{font-family:"Playfair Display",Georgia,"Times New Roman",serif; font-weight:800; line-height:1.15; margin:0 0 .5em}
+em{font-style:italic; color:var(--gold); font-family:"Playfair Display",Georgia,serif}
+p{margin:0 0 1.15em}
+a{color:inherit}
+.wrap{max-width:var(--maxw); margin:0 auto; padding-left:24px; padding-right:24px}
+section{padding-block:clamp(48px,7vw,86px)}
+.dark{background:var(--navy); color:var(--cream)}
+.dark h2{color:var(--cream)}
+.darker{background:var(--black); color:var(--cream)}
+.light{background:var(--cream); color:var(--ink)}
+.kicker{
+  font-size:12px; letter-spacing:.16em; text-transform:uppercase; font-weight:700;
+  color:var(--gold); margin:0 0 18px
+}
+h2{font-size:clamp(28px,4.2vw,42px); margin-bottom:.7em}
+h3{font-size:clamp(21px,2.6vw,26px); font-weight:600}
+.rule{width:64px; height:3px; background:var(--gold); border:0; margin:0 0 28px}
+
+/* hero */
+.hero{background:var(--black); color:var(--cream); padding-block:clamp(44px,6vw,72px) clamp(48px,7vw,80px);
+  padding-top:calc(clamp(44px,6vw,72px) + env(safe-area-inset-top,0px))}
+.brandbar{display:flex; align-items:center; gap:12px; margin-bottom:clamp(34px,6vw,56px)}
+.brandbar svg{width:30px; height:30px; flex:none}
+.brandbar .wordmark{font-family:"Playfair Display",Georgia,serif; font-weight:800; font-size:21px; letter-spacing:.01em}
+.brandbar .wordmark span{color:var(--gold)}
+.brandbar .by{margin-left:auto; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--creammute); font-weight:500}
+.hero h1{font-size:clamp(32px,5.6vw,56px); max-width:19ch; margin-bottom:.45em}
+.hero .lede{font-size:clamp(18px,2.2vw,21px); color:var(--creammute); max-width:62ch}
+.hero .lede strong{color:var(--cream); font-weight:500}
+.meta{margin-top:34px; padding-top:22px; border-top:1px solid var(--line); font-size:14px; color:var(--creammute);
+  display:flex; flex-wrap:wrap; gap:6px 26px}
+.meta b{color:var(--gold); font-weight:700}
+
+/* lists */
+ul.points{list-style:none; padding:0; margin:0}
+ul.points li{position:relative; padding-left:30px; margin-bottom:20px; max-width:66ch}
+ul.points li:last-child{margin-bottom:0}
+ul.points li::before{content:""; position:absolute; left:0; top:.62em; width:9px; height:9px; border-radius:50%;
+  background:var(--gold)}
+.dark ul.points li::before{background:var(--gold)}
+.note{background:rgba(197,165,114,.12); border-left:3px solid var(--gold); padding:20px 24px; margin-top:32px; max-width:70ch}
+.note p:last-child{margin-bottom:0}
+
+/* option cards */
+.options{display:grid; gap:16px; margin-top:8px}
+.opt{border:1px solid rgba(19,28,38,.14); background:#fff; border-radius:10px; padding:22px 24px}
+.opt h3{font-family:"DM Sans",sans-serif; font-weight:700; font-size:18px; margin:0 0 8px; line-height:1.4}
+.opt p{margin:0; color:#3C4A57; font-size:17px}
+.opt.pick{background:var(--navy); border:1px solid var(--gold); position:relative; padding-top:30px}
+.opt.pick h3{color:var(--gold); font-size:20px}
+.opt.pick p{color:var(--creammute)}
+.opt.pick .tag{position:absolute; top:-11px; left:24px; background:var(--red); color:#fff; font-size:10px;
+  letter-spacing:.14em; text-transform:uppercase; font-weight:700; padding:4px 11px; border-radius:99px}
+
+/* stages */
+.stage{padding-top:clamp(34px,5vw,52px); border-top:1px solid rgba(19,28,38,.12); margin-top:clamp(34px,5vw,52px)}
+.stage:first-of-type{border-top:0; margin-top:0; padding-top:0}
+.stagenum{font-family:"Playfair Display",Georgia,serif; font-size:13px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--red); font-weight:800; margin:0 0 10px}
+.stage h3{max-width:24ch; margin-bottom:.6em}
+.stage p{max-width:66ch}
+figure{margin:32px 0 30px}
+figure img{border-radius:10px; border:1px solid rgba(19,28,38,.12)}
+figcaption{font-size:15px; color:var(--muted); margin-top:12px; max-width:60ch}
+
+/* proof */
+.proof{display:grid; gap:18px; margin:30px 0 0}
+.proof li{list-style:none; border-left:2px solid var(--gold); padding:2px 0 2px 20px; max-width:66ch}
+.proof b{color:var(--gold); font-weight:700}
+.bio{display:flex; gap:26px; align-items:flex-start; margin-top:40px; padding-top:32px; border-top:1px solid var(--line)}
+.bio img{width:96px; height:96px; border-radius:50%; flex:none}
+.bio p{font-size:17px; color:var(--creammute); margin:0; max-width:58ch}
+
+/* table */
+.tablewrap{overflow-x:auto; -webkit-overflow-scrolling:touch; margin-top:8px}
+table{border-collapse:collapse; width:100%; min-width:560px; font-size:17px}
+th,td{text-align:left; padding:15px 18px; vertical-align:top; border-bottom:1px solid rgba(19,28,38,.12)}
+thead th{font-family:"DM Sans",sans-serif; font-size:11px; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--muted); font-weight:700; border-bottom:2px solid var(--gold); padding-bottom:10px}
+tbody td:first-child{font-weight:700; width:38%}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:rgba(19,28,38,.03)}
+
+/* price */
+.price{border:1px solid var(--gold); border-radius:12px; padding:clamp(26px,4vw,38px); margin-bottom:32px;
+  background:rgba(197,165,114,.08)}
+.pricenum{font-family:"Playfair Display",Georgia,serif; font-size:clamp(40px,7vw,64px); font-weight:800;
+  color:var(--gold); line-height:1; margin:0 0 14px}
+.pricenum small{font-family:"DM Sans",sans-serif; font-size:16px; font-weight:500; color:var(--creammute); letter-spacing:.02em}
+.price p{color:var(--creammute); margin-bottom:0; max-width:64ch}
+.guar{border-top:1px solid var(--line); margin-top:22px; padding-top:22px}
+.guar b{color:var(--cream)}
+
+/* faq */
+.faq{margin-top:8px}
+.faq .q{font-weight:700; font-size:18px; margin:0 0 6px; color:var(--ink)}
+.faq .a{margin:0 0 26px; max-width:68ch; color:#3C4A57}
+.faq .a:last-child{margin-bottom:0}
+
+/* decision */
+.decide{display:grid; gap:16px; margin:34px 0 36px}
+.dbox{border:1px solid var(--line); border-radius:10px; padding:24px 26px; background:rgba(245,240,235,.04)}
+.dbox.go{border:2px solid var(--red); background:rgba(230,57,70,.08)}
+.dbox h3{font-family:"DM Sans",sans-serif; font-size:18px; font-weight:700; color:var(--cream); margin:0 0 8px}
+.dbox.go h3{color:#fff}
+.dbox p{color:var(--creammute); margin:0; font-size:17px}
+.cta{display:inline-block; background:var(--red); color:#fff; text-decoration:none; font-weight:700; font-size:17px;
+  padding:16px 30px; border-radius:8px; letter-spacing:.01em}
+.cta:hover{background:#cf323e}
+.signoff{margin-top:34px; padding-top:26px; border-top:1px solid var(--line); color:var(--creammute); font-size:16px}
+.signoff b{color:var(--gold)}
+footer{background:var(--black); color:var(--creammute); font-size:13px; padding:26px 0;
+  padding-bottom:calc(26px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center}
+
+@media (min-width:760px){
+  .options{grid-template-columns:1fr 1fr}
+  .opt.pick{grid-column:1 / -1}
+  .decide{grid-template-columns:1fr 1fr}
+}
+@media print{
+  .dark,.darker,.hero{background:#fff !important; color:#000 !important}
+  .dark h2,.hero h1{color:#000 !important}
+  .hero .lede,.price p,.dbox p,.bio p,.signoff{color:#333 !important}
+  section{padding-block:18px}
+  .cta{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brandbar">
+      <svg viewBox="0 0 100 100" role="img" aria-label="Sync mark"><circle cx="50" cy="50" r="38" fill="none" stroke="#C5A572" stroke-width="8"/><circle cx="50" cy="50" r="14" fill="#E63946"/></svg>
+      <div class="wordmark"><span>Sync</span> Selling</div>
+      <div class="by">by Joe Milnes</div>
+    </div>
+    <h1>How to turn solar into a <em>proper revenue stream</em>, without Alex and JJ selling every job</h1>
+    <p class="lede">On nine out of ten of your jobs your lads already have the roof off, so when the customer stood on that job asks about solar he's asking a builder he already trusts, and you win it. <strong>Every solar job MFP has won has come from inside your own network.</strong></p>
+    <p class="lede">What you haven't got is a way for anybody outside that network to find you, and a way for somebody other than Alex and JJ to sell to them when they do. We build you both, inside a month, off ninety minutes of Alex's and JJ's time.</p>
+    <div class="meta">
+      <div>Prepared for <b>Matt, Alex and JJ</b>, MFP Building Solutions</div>
+      <div>From <b>Joe Milnes</b>, Revitk</div>
+      <div><b>15 September 2026</b></div>
+    </div>
+  </div>
+</header>
+
+<section class="light">
+  <div class="wrap">
+    <p class="kicker">Where you want to get to</p>
+    <h2>What you want</h2>
+    <hr class="rule">
+    <ul class="points">
+      <li>MFP earning on commercial solar alongside the building work, with enquiries coming in from people who have never heard of you.</li>
+      <li>A salesperson who can run the solar side on his own, arriving at a sales process that's already written down and already proven on real jobs.</li>
+      <li>JJ back on the electrical side and the accreditations.</li>
+      <li>Domestic switched on behind the commercial work once JJ has the accreditations through, running off the same written process.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <p class="kicker">Where you are today</p>
+    <h2>What is stopping you, and what it costs</h2>
+    <hr class="rule">
+    <ul class="points">
+      <li>Nobody outside your own network is ringing you about solar, so the solar side can only ever grow as big as the number of people you already know.</li>
+      <li>Alex and JJ do all the selling between them. Every hour JJ spends quoting is an hour off the accreditations and the electrical work you moved him across to do.</li>
+      <li>The diary, the quotes and the live jobs sit across three spreadsheets, and nobody's job is to chase a quote that has gone quiet, so it dies without anyone noticing.</li>
+      <li>The solar salesperson Alex and JJ met told them MFP isn't ready for him. Until that changes he stays where he is, and the two of them keep selling.</li>
+    </ul>
+    <div class="note">
+      <p><b>Alex and JJ have never written down the way they sell solar.</b> Because it isn't written down, nobody else at MFP can run it, you can't hold a new rep to it, and you can't tell whether an advert worked, because nobody has agreed what should happen to an enquiry once it lands.</p>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <p class="kicker">What you could do about it</p>
+    <h2>Your options</h2>
+    <hr class="rule">
+    <div class="options">
+      <div class="opt">
+        <h3>Carry on as you are</h3>
+        <p>You keep winning solar off the roofs you're already taking off, and the solar side never gets bigger than the number of people you already know.</p>
+      </div>
+      <div class="opt">
+        <h3>Switch the ads on now</h3>
+        <p>The enquiries land in the same three spreadsheets, with Alex and JJ the only two people able to answer them, so you pay for advertising while you find out which parts of your process don't hold up.</p>
+      </div>
+      <div class="opt">
+        <h3>Hire the salesperson first</h3>
+        <p>He told Alex and JJ himself that he needs leads coming in and something written to follow. With neither, he sells solar his own way, and you have no way of telling a good job from a bad one.</p>
+      </div>
+      <div class="opt">
+        <h3>Buy a programme you run yourselves</h3>
+        <p>Those companies send you the templates and the training, and then Alex and JJ still have to write your process themselves in the gaps between running jobs, which is time neither of them has.</p>
+      </div>
+      <div class="opt pick">
+        <span class="tag">What this proposal covers</span>
+        <h3>Work with Revitk</h3>
+        <p>We do everything for you. We get everything Alex and JJ know about selling solar out of their heads, and we build you the process step by step: how the ads are handled, what the texts say, the automations you need behind them, how the price and the savings go in front of the customer, and what your man asks when he's stood on site. All of it sits inside a framework that's already proven in businesses like yours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <p class="kicker">The deliverable</p>
+    <h2>What we build for you</h2>
+    <hr class="rule">
+    <ul class="points">
+      <li>An advertising strategy written out in full for whoever runs your campaigns, so the enquiries landing at MFP are for the size of job you actually want.</li>
+      <li>A way of qualifying those enquiries before anybody drives anywhere, so Alex spends his days on the people ready to buy and not on the ones who only ever wanted a number.</li>
+      <li>A quote to site visit to deposit playbook that any new salesperson can pick up.</li>
+      <li>A documented process that lives in the business rather than in Alex's or JJ's head.</li>
+      <li>A hiring strategy, so you get the right rep at the right level.</li>
+      <li>All the numbers you should be tracking, why each one matters, and one place you can look to see how the rep is doing, so you're judging him on his numbers instead of on gut feel.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <p class="kicker">The work</p>
+    <h2>How we do it</h2>
+    <hr class="rule">
+
+    <div class="stage">
+      <p class="stagenum">Stage one</p>
+      <h3>What you need to build, and where you're losing money today</h3>
+      <p>Stage one gives you absolute clarity on four things: what MFP has to build, where you're losing money on solar today, what process stops that happening, and what a new starter has to be able to read, all before you hire anybody or spend a pound on advertising.</p>
+      <p>Most business owners know the sales side needs sorting, so they throw money at it. They find an ads agency, or they hire a salesperson, and they hope. Before you take any action like that, you don't want to be pouring water into a bucket that might have massive holes in it you don't realise are there. We find every hole where the money is running out of MFP, and we plug it with process.</p>
+      <figure>
+        <img src="assets/toon-bucket.png" width="1454" height="812" alt="Two panels. On the left a flustered salesman pours a watering can marked LEADS into a bucket with four holes labelled nothing written down, quotes go quiet, only two people can sell and no follow up, and the water runs out across the floor. On the right the same can pours into the same bucket with every hole plugged, labelled PROCESS, and the bucket fills up.">
+        <figcaption>Pour leads into a bucket with holes in it and you pay to watch the money run out. Find the holes first, plug them with process, then pour.</figcaption>
+      </figure>
+      <p>That starts with ninety minutes with Alex and JJ, working out which customers are worth driving to, which jobs and which areas make you money, and what MFP says about itself. Off the back of that we write the campaign brief and the ad copy, so your ads person can run it on the Monday exactly as it's written.</p>
+    </div>
+
+    <div class="stage">
+      <p class="stagenum">Stage two</p>
+      <h3>We write the whole thing down for you</h3>
+      <p>We build all of it for you.</p>
+      <p>Most founders know they should have the process written down and something to hand a new starter. What actually happens when they hire is "follow me round for a bit, then pick it up and do what works." The new man learns half of it, does the rest his own way, and nobody can tell whether he's doing a good job or a bad one.</p>
+      <p>We write the whole thing down, from the enquiry landing to the deposit clearing. That's the text, the WhatsApp and the email that go to the customer automatically the minute an enquiry arrives, the questions Alex asks on the phone that decide whether a job is worth driving to, how he runs the site visit, how he puts the savings forecast and the price in front of the customer, and the follow up that goes out the day a quote goes quiet. We record the training videos that teach a new starter to run it, and we map out what you need from your technology so all of it actually happens.</p>
+      <p>A salesperson can then walk in having never met Alex or JJ, read the training, and come out ready to take calls.</p>
+      <p>We also put a number on every stage and write the management guide that tells you what good looks like at each one. Out of that you get the three or four numbers you keep an eye on, which is how you tell from your desk whether the solar side is being sold properly.</p>
+      <p>All of it is written in Alex's and JJ's own words, so it sounds like MFP. Before you spend anything on advertising, Alex runs the whole process on the customer you did the big extension for, who has already asked him about solar, so you watch it win work first.</p>
+    </div>
+
+    <div class="stage">
+      <p class="stagenum">Stage three</p>
+      <h3>Six weeks of coaching while it goes in</h3>
+      <p>We stay with you for six weeks while the process goes in, so by the end MFP is running it on real jobs every week.</p>
+      <p>Joe works your live solar deals with you across those six weeks, starting with Alex on the customers you already have. Alex records his solar calls, and our app scores every one against your own call guide the same day, sends him a coaching note and flags the deals going quiet. The same thing runs for your salesperson from his first day. We write the hiring strategy too, so you know what to look for in a rep, what to pay him and what to hold him to.</p>
+      <p>The coaching lands on the call that has just been made, while it's still fresh, and you see how the solar side is doing from its numbers rather than from what anybody tells you.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <p class="kicker">Proof</p>
+    <h2>Building companies that were where you are</h2>
+    <hr class="rule">
+    <p style="max-width:66ch; color:var(--creammute)">Luke, Tom and Matej below are all builders, and none of them sells solar. In every one of those businesses one or two people were the only ones who could sell, and none of them had written down how they did it, which is where you are with Alex and JJ.</p>
+    <ul class="proof">
+      <li>Luke at Swift Brick was doing all the selling himself, with nothing written down. He closed <b>£30,000 in his first two weeks</b> running the written process, walking the quote through in person the day after the call.</li>
+      <li>Tom at Heritage Build Group closed <b>£600,000 in thirty days</b>, after Joe went through the recordings of his own calls with him and wrote his lines down.</li>
+      <li>Matej at MORPH closed <b>£500,000 of extra business in three months</b>.</li>
+    </ul>
+    <div class="bio">
+      <img src="assets/joe.jpg" width="96" height="96" alt="Joe Milnes">
+      <p>Joe has coached 300 founders to over £185m in closed revenue, and he has spent twenty years building outbound sales teams from scratch, five of them running sales enablement at a multi-million enterprise IT reseller while it grew from £50m to £100m.</p>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <p class="kicker">Line by line</p>
+    <h2>What you get</h2>
+    <hr class="rule">
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>What you get</th><th>What it does for you</th></tr></thead>
+        <tbody>
+          <tr><td>The ninety minute workshop with Joe</td><td>Everything Alex and JJ know about selling solar comes out in one session, and every asset below is written from what they say in it</td></tr>
+          <tr><td>Who you go after, and who you leave alone</td><td>You agree which commercial solar jobs, in which areas, are worth Alex driving to, before you spend anything on advertising</td></tr>
+          <tr><td>The advertising strategy and the ad copy</td><td>Ready to hand to whoever runs your campaigns, to run exactly as written</td></tr>
+          <tr><td>Your sales process map, enquiry to deposit</td><td>Every stage named, with the person who owns it, what good looks like there, and the point where you're losing enquiries</td></tr>
+          <tr><td>Your call guides, one per call type</td><td>Alex's and JJ's own words for each moment in the call, so anybody can run your call your way</td></tr>
+          <tr><td>Every message written for you</td><td>The text, WhatsApp and email that go out the minute an enquiry lands, the reminders before the visit, and the follow up after it</td></tr>
+          <tr><td>The qualifying questions before a site visit</td><td>Alex stops driving across the county to a job that was never going to happen</td></tr>
+          <tr><td>The site visit and the way you present the price</td><td>The customer is expecting Alex and ready to talk about money when he gets there</td></tr>
+          <tr><td>Your sales process document, with the scripts</td><td>The whole thing in one place, written so a new starter could follow it on day one</td></tr>
+          <tr><td>The sixty minute playback with Joe</td><td>Alex and JJ correct the draft live, so what goes live is theirs</td></tr>
+          <tr><td>The training videos</td><td>A salesperson learns your way of selling in days rather than months</td></tr>
+          <tr><td>The hiring strategy</td><td>What the rep looks like, what you pay him, what you ask him at interview, and what you hold him to</td></tr>
+          <tr><td>The management guide, with a number on every stage</td><td>You see how the solar side is being run without sitting in on the calls</td></tr>
+          <tr><td>Six weeks of coaching on your live deals</td><td>The process goes in while Joe is still stood next to you, so it's running properly before you're on your own with it</td></tr>
+          <tr><td>Everything built, yours to keep</td><td>Stop at the end and it still works</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <p class="kicker">The money</p>
+    <h2>The commercials</h2>
+    <hr class="rule">
+    <div class="price">
+      <p class="pricenum">£5,000 <small>plus VAT</small></p>
+      <p>The build and the six weeks of coaching. The build comes back inside the month, and the six weeks of coaching run from the day the process goes live, so you're about ten weeks from here to MFP selling solar off a written process.</p>
+      <p style="margin-top:14px">Put the smallest commercial job you would take on at £50,000. One extra job at that size, won because somebody outside your network found you and Alex handled the enquiry properly, pays for this several times over on margin alone.</p>
+      <div class="guar">
+        <p style="margin-bottom:14px"><b>You get your money back if you're not happy to hire a salesperson against it.</b> We build your process and present it back to you, and if you won't put a rep in behind it, you get every penny back, no questions asked, and you keep everything built to that point.</p>
+        <p style="margin-bottom:14px"><b>We do the work.</b> You're running building jobs and you haven't got the time to write any of this. Alex and JJ give ninety minutes to the workshop at the start and an hour or two a week after that, and we write every word of the rest in the background. The two jobs that stay with you are putting the content we write into your system and having somebody run the ads we brief.</p>
+        <p><b>Everything is yours to keep.</b> The process, the guides, the scripts and the videos are your documents, whether you carry on with us afterwards or not.</p>
+      </div>
+    </div>
+    <p style="color:var(--creammute); max-width:66ch">After the six weeks you carry on with us on a monthly retainer, <b style="color:var(--gold)">£500 to £2,500 plus VAT</b>. It runs from your process and your call guides living on our app with your team on the group coaching calls, all the way up to full fractional, where Joe runs your solar sales as your sales manager with weekly sessions with the team. You pick the level once you can see what the work is producing.</p>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <p class="kicker">Before you ask</p>
+    <h2>The questions you are going to ask</h2>
+    <hr class="rule">
+    <div class="faq">
+      <p class="q">How much of our time does this take?</p>
+      <p class="a">Ninety minutes at the start to get everything out of Alex's and JJ's heads, then an hour or two a week between them, which includes the sixty minute playback. We do the lot and build the process in the background, so the three of you get on with what you should be doing.</p>
+
+      <p class="q">Who runs it?</p>
+      <p class="a">Joe. Every workshop and every conversation is with him, and he writes the assets himself with AI behind him, which is how the whole build comes back inside the month.</p>
+
+      <p class="q">Do we need a CRM?</p>
+      <p class="a">A good sales process works whatever technology sits underneath it, even a Google Sheet. We'll recommend a few low cost options that are quick to put in and that we've seen work well for clients running a similar system to yours.</p>
+
+      <p class="q">Will you set up our CRM?</p>
+      <p class="a">No. We tell you what good looks like and what you need to do, and we write all the content that goes in it, the email templates and the WhatsApp templates and the rest. Somebody at your end puts it in.</p>
+
+      <p class="q">Do you run our ads?</p>
+      <p class="a">No, and it's the same answer as the CRM. We write it all out for you, the targeting, the copy and the budget, and we walk your ads person through it, but they run it. If you haven't got one, Joe will tell you what to look for and what to pay.</p>
+
+      <p class="q">Who answers an enquiry before we hire anybody?</p>
+      <p class="a">Nobody has to sit waiting, because the text, the WhatsApp and the email go out automatically the moment an enquiry comes in. The call that follows arrives as a task for whoever you name in the workshop, with the words to say already written.</p>
+
+      <p class="q">What happens if it doesn't work?</p>
+      <p class="a">We build your process, and if you're not happy to hire a salesperson against it, you get every penny back. No questions asked.</p>
+
+      <p class="q">What happens if the salesperson doesn't work out?</p>
+      <p class="a">The process stays in the business and the next rep starts from it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="darker">
+  <div class="wrap">
+    <p class="kicker">Over to you</p>
+    <h2>The decision</h2>
+    <hr class="rule">
+    <div class="decide">
+      <div class="dbox go">
+        <h3>Go ahead. £5,000 plus VAT.</h3>
+        <p>We write down the way MFP sells solar, Alex proves it on customers you already have, we coach you through six weeks of live deals, and you get every penny back if you're not happy to hire a salesperson against it.</p>
+      </div>
+      <div class="dbox">
+        <h3>Leave it.</h3>
+        <p>You carry on winning solar off the roofs you're taking off anyway, and the solar side stays the size of the people you already know until somebody at MFP finds the time to build a way of bringing new enquiries in.</p>
+      </div>
+    </div>
+    <a class="cta" href="mailto:joe@revitk.com?subject=MFP%20solar%20proposal">Reply to Joe</a>
+    <div class="signoff">
+      <p>The three of you are booked in with Joe at <b>2pm on Tuesday 15 September</b>. Have a read before then and bring the questions you want answering, and tell him on the call which of those two you're taking.</p>
+      <p style="margin-bottom:0">Joe Milnes, Revitk</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>Revitk · The Sync Selling System</div>
+    <div>Prepared for MFP Building Solutions, 15 September 2026</div>
+    <div style="margin-left:auto"><a href="https://www.revitk.com" style="color:var(--gold); text-decoration:none">revitk.com</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

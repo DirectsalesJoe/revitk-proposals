@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Tree Monkey Storm-season Call</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap">
+<style>
+/* Layout: one reading column of numbered steps; each step pairs plain instructions with a drawn copy of the Instantly screen, the button to press ringed. */
+:root{
+  --green:#004f27; --ground:#ffffff; --band:#f1f1f1; --ink:#3f3f3f; --muted:#6f6f6f; --line:#dedede;
+  --head:#004f27; --card:#ffffff; --tip:#eef5f0;
+  --ui-bg:#111113; --ui-panel:#1b1b1e; --ui-line:#2c2c31; --ui-ink:#ececef; --ui-muted:#8e8e96; --ui-blue:#2f7cf6; --mark:#9fe0b4;
+  --font:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ground:#0e1611;--band:#15201a;--ink:#dfe6e1;--muted:#a3b0a7;--line:#2a3a30;--head:#8fd3a6;--card:#122019;--tip:#16291e;color-scheme:dark}}
+:root[data-theme="dark"]{--ground:#0e1611;--band:#15201a;--ink:#dfe6e1;--muted:#a3b0a7;--line:#2a3a30;--head:#8fd3a6;--card:#122019;--tip:#16291e;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.65;margin:0}
+.wrap{max-width:780px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+header.top{background:var(--green);color:#fff}
+header.top .wrap{padding-block:28px 34px;display:flex;flex-direction:column;gap:14px}
+header.top img{width:150px;background:#fff;border-radius:6px;padding:6px 10px}
+header.top h1{font-weight:500;font-size:clamp(1.7rem,4.5vw,2.4rem);line-height:1.2;margin:0;text-wrap:balance}
+header.top p{margin:0;max-width:60ch;opacity:.92}
+h2{color:var(--head);font-weight:500;font-size:1.55rem;margin:56px 0 6px;text-wrap:balance}
+h2 + .lede{margin-top:0;color:var(--muted)}
+h3{color:var(--head);font-weight:700;font-size:1.08rem;margin:0;text-wrap:balance}
+p{margin:0 0 14px;max-width:66ch}
+.box{background:var(--band);border-radius:8px;padding:20px 22px;margin:22px 0}
+.box h3{margin-bottom:8px}
+.box p:last-child{margin-bottom:0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:10px 0 6px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;color:var(--head);font-size:.92rem}
+td.n{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;border-bottom:none}
+.small{font-size:.88rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.split > div{min-width:0}
+.step{display:grid;gap:14px;padding:28px 0;border-top:1px solid var(--line)}
+.step:first-of-type{border-top:none}
+.stephead{display:flex;gap:14px;align-items:baseline}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.95rem;transform:translateY(6px)}
+.step ol,.step ul{margin:0;padding-left:22px;max-width:64ch}
+.step li{margin-bottom:6px}
+.why{background:var(--tip);border-left:4px solid var(--green);padding:12px 16px;border-radius:0 6px 6px 0;font-size:.95rem}
+.why p{margin:0}
+.parts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.parts li{background:var(--band);border-radius:20px;padding:5px 13px;font-size:.88rem}
+.parts a{color:var(--head);text-decoration:none;font-weight:500}
+.parts a:focus-visible{outline:2px solid var(--head);outline-offset:2px}
+blockquote{margin:0;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:8px;font-style:italic;max-width:64ch}
+
+.doc h2{margin-top:44px} .doc h3{margin:26px 0 8px} .doc blockquote{font-style:normal;margin:10px 0 16px}
+.doc hr{border:none;border-top:1px solid var(--line);margin:30px 0}
+.email{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:12px 0 18px;max-width:66ch}
+.email p{margin:0 0 10px}.email .subj{color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.sheet{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--green);border-radius:8px;padding:22px 24px;max-width:66ch}
+.draft{background:var(--band);border-radius:6px;padding:10px 14px;font-size:.92rem;color:var(--muted);margin:18px 0 0}
+footer{margin-top:48px;color:var(--muted);font-size:.85rem}</style>
+</head><body>
+<header class="top"><div class="wrap">
+  <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAZABkAAD/7AARRHVja3kAAQAEAAAAPAAA/+EEAWh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8APD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgOS4xLWMwMDMgNzkuOTY5MGE4N2ZjLCAyMDI1LzAzLzA2LTIwOjUwOjE2ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InV1aWQ6NUQyMDg5MjQ5M0JGREIxMTkxNEE4NTkwRDMxNTA4QzgiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6RUYzNjAyNTAwQjc2MTFGMTkyRDJFNEM2RERCQ0ZDRTIiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6RUYzNjAyNEYwQjc2MTFGMTkyRDJFNEM2RERCQ0ZDRTIiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgSWxsdXN0cmF0b3IgQ1M0Ij4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6YTY3NzRmZTktZjAxYy00YTY0LWExMTUtOTZmNzBlNjNjNmYwIiBzdFJlZjpkb2N1bWVudElEPSJhZG9iZTpkb2NpZDpwaG90b3Nob3A6NGY2M2QyMGYtYWNhMS0zODRiLWFmY2MtODAxYzEzZGE0YmRhIi8+IDxkYzp0aXRsZT4gPHJkZjpBbHQ+IDxyZGY6bGkgeG1sOmxhbmc9IngtZGVmYXVsdCI+UHJpbnQ8L3JkZjpsaT4gPC9yZGY6QWx0PiA8L2RjOnRpdGxlPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pv/tAEhQaG90b3Nob3AgMy4wADhCSU0EBAAAAAAADxwBWgADGyVHHAIAAAIAAgA4QklNBCUAAAAAABD84R+JyLfJeC80YjQHWHfr/+4ADkFkb2JlAGTAAAAAAf/bAIQABgQEBAUEBgUFBgkGBQYJCwgGBggLDAoKCwoKDBAMDAwMDAwQDA4PEA8ODBMTFBQTExwbGxscHx8fHx8fHx8fHwEHBwcNDA0YEBAYGhURFRofHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8f/8AAEQgAyAGQAwERAAIRAQMRAf/EALIAAQACAgMBAAAAAAAAAAAAAAAFBgQHAgMIAQEBAAMBAQEAAAAAAAAAAAAAAAECAwQFBhAAAQQBAwIDAwYHCQ4HAAAAAgABAwQFERIGIQcxQRNRYSJxgTIjFAiRoUJSYnIVgpOzw3U2Vhc3wdGSorJz0yQ0dLQ1Fjix4fHCM0N2EQEAAgIBAwIDBwMEAwEAAAAAAQIRAwQhMRJBUXEyE2GBoSJCMxSxUnKR0SMFwWIkNP/aAAwDAQACEQMRAD8A9UoCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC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ekp496xny9YwwMnQ7n8ppnib1elxzFWW9O/PDOVu0cL9Dji0EAHe3R3dVtF7RiekLVtrpOYzaV5x1CrjqFahUD06tSIIYI28gjFhFvwMt4jEYc1rTM5lkKUCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIP/9k=" alt="Tree Monkey Tree Care Ltd">
+  <h1>The storm-season call</h1>
+  <p>The call you make to a golf club, a hotel, a school or a retirement village that has never heard of you. One job: a date for the free walk round.</p>
+</div></header>
+<main class="wrap doc">
+<p>This is the call you make to a golf club, a hotel, a school or a retirement village that's never heard of you. It's short, it offers them something they'd normally pay for, and it ends with a date in the diary or a friendly no.</p>
+<p>You told us the block is the phone: "I hate rejection", and "I have this thing about corporations and big men on the other end of these phones". On site you win, every time. So this call has one job, which is to get you on site. It doesn't sell tree work. It offers a free walk round before the winter, and that's all.</p>
+<p>It's easier than it sounds, because you're not ringing to ask for anything. You're ringing to give them something, and if they don't want it, that's fine. In your world, you're the expert and they're lucky to have you walk their trees. The call should feel like that too: take it or leave it, I'm good.</p>
+<p>One rule before you dial. If you're telling them you're in their area, it has to be true that week. When you've got a real job nearby, use the first reason below. When you haven't, use the second.</p>
+<hr>
+<h2>1. Who you ask for</h2>
+<p>The person you want looks after the grounds or the buildings. At a golf club it's the course manager or the head greenkeeper. At a hotel or an estate it's the estates manager or the general manager. At a school it's the business manager or the site manager. At a retirement village it's the village manager.</p>
+<p>If you get reception, ask for them by the job, not the name:</p>
+<blockquote>
+<p>"Hi, it's John from Tree Monkey, the tree surgeons. Who looks after the trees and the grounds there?"</p>
+</blockquote>
+<hr />
+<h2>2. The opening</h2>
+<blockquote>
+<p>"Hi, is that [name]? It's John Jones from Tree Monkey, we're tree surgeons over in [your town]. We've not spoken before, but I've rung with something specific in mind. Do you mind if I tell you what it is, and you can tell me if it's any use?"</p>
+</blockquote>
+<p>Then stop and let them answer. Nearly everyone says go on.</p>
+<hr />
+<h2>3. Why you're ringing</h2>
+<p><strong>When you've got a real job near them:</strong></p>
+<blockquote>
+<p>"We've been asked to go and look at the trees at a [golf club / school / care home] just down the road from you, before the storms come and before they get anything done. As we're over your way on [day], I wondered if it's worth popping round to you too while we're there?"</p>
+</blockquote>
+<p><strong>When you haven't:</strong></p>
+<blockquote>
+<p>"Storm season's coming up, and after two dry summers a lot of trees are weaker than they look. We've had a few come down already this autumn, one onto a roof. So we're offering a free safety walk round to [golf clubs / schools / retirement villages] near us before the winter, and I wondered if it'd be any use to you."</p>
+</blockquote>
+<p>Never name the client down the road unless they've said you can. "A golf club just down the road" does the job.</p>
+<hr />
+<h2>4. The three questions</h2>
+<p>Before you offer the visit, ask these. They tell you whether it's worth your time, and they get them thinking about their own trees.</p>
+<blockquote>
+<p>"Can I ask three quick things, so I know if it's worth your time?"</p>
+<ol>
+<li>"When was your last tree survey done?"</li>
+<li>"And who did it for you?"</li>
+<li>"Has anything come down, or worried you, since?"</li>
+</ol>
+</blockquote>
+<p>Listen. If the survey's older than two years, or a big firm did it for free, or something's come down, you're talking to the right person. Two years is the widely accepted maximum between surveys, and you can say so.</p>
+<p>If they've had a free report from a big firm, ask one more:</p>
+<blockquote>
+<p>"Did it come with a quote for the work?"</p>
+</blockquote>
+<hr />
+<h2>5. The offer</h2>
+<blockquote>
+<p>"Right. Here's what I'd suggest. I come out and we walk the site together, you and me. I tell you on the day which trees I'd worry about before the wind comes, and which I wouldn't. If you need a proper survey, I'll tell you, and I'll put you in touch with a consultant who's independent of us, because the person who writes your report should never be the person who does the cutting. If you don't need one, I'll tell you that too."</p>
+<p>"It's free, it's spoken advice on the day, and nothing gets written down that you then have to act on."</p>
+</blockquote>
+<hr />
+<h2>6. The close</h2>
+<p>Ask for the day straight away. Never leave it as "I'll send some dates".</p>
+<blockquote>
+<p>"I'm over your way on [day]. Would the morning or the afternoon be better?"</p>
+</blockquote>
+<p>When they say a time: "Lovely. I'll send you an invite now so it's in both our diaries. Who else should be there when we walk round?"</p>
+<hr />
+<h2>When they push back</h2>
+<p><strong>"We've already got a tree surgeon."</strong></p>
+<blockquote>
+<p>"Brilliant, keep them. This isn't about the work. It's a second pair of eyes before the winter, and if everything's in hand, I'll tell you and you've lost nothing."</p>
+</blockquote>
+<p><strong>"We've just had a survey."</strong></p>
+<blockquote>
+<p>"Good. When was it done, and has everything on it been done yet?" If anything on it is still waiting, that's the reason to walk round.</p>
+</blockquote>
+<p><strong>"Can you just send me an email?"</strong></p>
+<blockquote>
+<p>"Course I can. So I send you the right thing, is it the trees near the paths and the buildings you'd want looked at, or the whole site?" Then: "And if it makes sense when you've read it, shall we pencil in [day] now and you can cancel if not?"</p>
+</blockquote>
+<p><strong>"We haven't got the budget."</strong></p>
+<blockquote>
+<p>"There's nothing to pay. It's a walk round. If you need work done, you'll get a quote and you can take it to anyone you like."</p>
+</blockquote>
+<p><strong>"Not interested."</strong></p>
+<blockquote>
+<p>"No problem at all, thanks for your time. If a tree comes down this winter, we're just over in [your town]." Then put the phone down and dial the next one. That one was never yours.</p>
+</blockquote>
+<hr />
+<h2>If you get voicemail</h2>
+<blockquote>
+<p>"Hi [name], it's John Jones from Tree Monkey, the tree surgeons in [your town]. We're over your way on [day] looking at some trees before the storms, and I wondered if it's worth popping round to you while we're there. It's free and it's just a walk round. My number's [number]. Thanks."</p>
+</blockquote>
+<p>Then send the first email the same day, so your name's in front of them twice.</p>
+<hr />
+<h2>After every call</h2>
+<p>Write three things on the call sheet, in the columns at the end, before you dial the next one: who you spoke to, when their last survey was, and what happens next. A call with no next step written down didn't happen.</p><p class="draft">A first draft. We shape the words with you before you make the first call.</p>
+<footer>Revitk for Tree Monkey Tree Care Ltd, 2 November 2026.</footer>
+</main>
+</body></html>

@@ -1,0 +1,165 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex, nofollow"><title>Formara: How to turn the deals on the cusp into projects, without becoming a salesperson</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;700;800&display=swap"><style>
+:root{--ink:#111D4A;--paper:#FFFFFF;--pale:#EEF2F8;--biro:#1F3FBF;--feint:#C9D8EE;--edge:#D3DDEB;--yellow:#FFE414;--soft:#B9C3E6;
+--font:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--pale);color:var(--ink);font-family:var(--font)}
+body{font-size:17px;line-height:1.6}
+.mast{background:var(--ink);color:var(--paper)}
+.mast .in{max-width:780px;margin:0 auto;padding:calc(24px + env(safe-area-inset-top,0px)) 16px 34px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:34px}
+.lockup{display:flex;align-items:center;gap:10px}
+.lockup svg{width:38px;height:38px;flex:none}
+.lockup b{display:block;font-weight:800;font-size:19px;letter-spacing:-.01em;line-height:1.1}
+.lockup span{display:block;font-size:12.5px;color:var(--soft);line-height:1.2}
+.tag{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);text-align:right;line-height:1.6}
+.tag span{display:block;font-weight:400;letter-spacing:.1em}
+h1{margin:0;font-size:clamp(30px,5.4vw,46px);line-height:1.12;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--yellow)}
+main{max-width:780px;margin:0 auto;padding:22px 16px calc(56px + env(safe-area-inset-bottom,0px))}
+section{background:var(--paper);border:1px solid var(--edge);border-radius:4px;padding:24px 24px 12px;margin:0 0 16px}
+h2{margin:0 0 14px;font-size:23px;line-height:1.25;font-weight:800;letter-spacing:-.01em;padding-bottom:12px;border-bottom:1px solid var(--feint)}
+p{margin:0 0 14px}
+ul{padding-left:20px;margin:0 0 6px}
+li{margin:0 0 13px;padding-left:2px}
+li::marker{color:var(--biro)}
+strong{font-weight:800}
+a{color:var(--biro);font-weight:700;text-underline-offset:3px}
+p.tick{font-weight:700;padding:14px 16px 14px 46px;border:1px solid var(--edge);border-radius:4px;position:relative;margin-bottom:12px}
+p.tick::before{content:"";position:absolute;left:15px;top:16px;width:18px;height:18px;border:2px solid var(--ink);border-radius:3px;transform:rotate(-2deg)}
+.video{position:relative;width:100%;aspect-ratio:16/9;background:var(--ink);border-radius:4px;overflow:hidden;margin:4px 0 12px}
+.video iframe,.video wistia-player{position:absolute;inset:0;width:100%;height:100%;border:0}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:4px 0 14px}
+.review{border:1px solid var(--edge);border-radius:4px;padding:14px 16px}
+.review .stars::before{content:'\2605\2605\2605\2605\2605';color:var(--ink);letter-spacing:2px;font-size:14px}
+.review p{font-size:15px;margin:6px 0 8px}
+.review p.who{font-weight:700;font-size:14px;margin:0}
+.app-mock{background:var(--ink);border-radius:4px;padding:14px;margin:4px 0 8px;color:var(--paper)}
+.app-bar{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;padding:2px 4px 12px;border-bottom:1px solid #2A3A78;margin-bottom:14px}
+.app-ring{width:14px;height:14px;border:3px solid var(--paper);border-radius:50%;position:relative;top:2px;flex:none}
+.app-ring::after{content:"";position:absolute;inset:2px;background:#E63946;border-radius:50%}
+.app-bar b{font-weight:800;font-size:16px;color:var(--yellow);white-space:nowrap}
+.app-bar span:last-child{font-size:12.5px;color:var(--soft)}
+.app-body{display:flex;flex-direction:column;gap:12px}
+.app-you{align-self:flex-end;max-width:82%;background:#1B2A63;border-radius:4px;padding:10px 13px;font-size:14.5px;line-height:1.45}
+.app-card{background:var(--paper);color:var(--ink);border-radius:4px;padding:13px 15px 10px}
+.app-card p{margin:0 0 8px;font-size:14.5px;line-height:1.45}
+.app-label{font-weight:800;font-size:12px!important;letter-spacing:.1em;text-transform:uppercase;color:#5A6488}
+.app-row{position:relative;padding-left:26px}
+.app-row::before{content:"";position:absolute;left:0;top:2px;width:14px;height:14px;border:2px solid var(--ink);border-radius:3px;transform:rotate(-2deg)}
+.app-row.done::after{content:"";position:absolute;left:5px;top:3px;width:5px;height:10px;border:solid var(--biro);border-width:0 3px 3px 0;transform:rotate(40deg)}
+.app-sec{font-weight:800;margin:10px 0 6px!important;padding-bottom:4px;border-bottom:1px solid var(--feint)}
+.app-line{height:8px;background:var(--pale);border-radius:2px;margin:0 0 7px!important}
+.app-line.short{width:62%}
+.app-btns{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+.app-btn{font-weight:700;font-size:14px;padding:7px 14px;border-radius:4px;border:1.5px solid var(--biro);color:var(--biro)}
+.app-btn.solid{background:var(--biro);color:var(--paper)}
+p.app-caption{font-size:13px;color:#5A6488;margin:0 0 16px}
+footer{text-align:center;font-size:13px;color:#5A6488;padding-top:8px}
+@media (max-width:640px){
+ body{font-size:16.5px}
+ .top{flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:26px}
+ .tag{text-align:left}
+ section{padding:20px 18px 8px}
+ h2{font-size:21px}
+ .reviews{grid-template-columns:1fr}
+}
+</style><script src="https://fast.wistia.com/player.js" async></script><script src="https://fast.wistia.com/embed/he7abom3nb.js" async type="module"></script><script src="https://fast.wistia.com/embed/h4akkgj8si.js" async type="module"></script></head><body><header class="mast"><div class="in"><div class="top"><div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Sync mark">
+  <circle cx="50" cy="50" r="38" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+  <circle cx="50" cy="50" r="13" fill="#E63946"/>
+</svg><div><b>Sync Selling</b><span>by Joe Milnes</span></div></div><div class="tag">Summary and discussion document<span>FORMARA · 29 NOVEMBER 2026</span></div></div><h1>Formara: How to turn the deals on the cusp into projects, <em>without becoming a salesperson</em></h1></div></header><main><section><h2>Why you can't leave the deals on the cusp another six months</h2>
+<ul>
+<li>You win 40 to 50 percent of live enquiries once you're set up as a supplier, but you don't yet have a way to get a champion through procurement first. So about one deal a month stalls before it gets there, and you put the cost at £300,000 to £350,000 a year.</li>
+<li>You've got two to four deals with existing clients right on the cusp, and a manufacturer who set you up as a supplier a year ago, but nothing that gives the people you deal with a case to take to their leadership. On Friday morning a contact asked whether they need a validation study, and you offered her a proposal with an approach and a budget, but not the reason her leadership should say yes.</li>
+<li>You've got good-fit names you've met at conferences, but no time to start a conversation with them, because you're doing the sales, the marketing and the accounts on top of the work.</li>
+<li>A couple of big clients bring most of the repeat work, and in your words, "it only takes for one of them to drop out and that's a big chunk of revenue gone."</li>
+</ul>
+<p>When I put that £300,000 to you, in your words: "When you put it like that, it's completely unacceptable."</p></section>
+<section><h2>What winning those deals would mean for Formara, and for you</h2>
+<ul>
+<li>If you converted the deals on the cusp, in your words, "I would probably hire another two, three people straight away."</li>
+<li>A client who starts a project with you tends to keep you for three to five years, so every one you win is worth far more than its first project.</li>
+<li>You want a sales process a graduate could follow, and someone local in Hull doing the early part of the sale, so you can go from 60 hours a week to about 20 over five years.</li>
+<li>You put your worst case at 20 percent of the ten or so deals that stall each year. On my sums, at your £40,000 median, that's £80,000 a year, before any of them turns into three to five years of work.</li>
+</ul></section>
+<section><h2>There are three ways the next few months go for Formara</h2>
+<ul>
+<li><strong>You work with me and it works.</strong> The deals on the cusp move, your champions have a case to take to their leadership, and the hires you talked about come with them.</li>
+<li><strong>You work with me and nothing moves.</strong> You stop within the first 30 days and get a full refund.</li>
+<li><strong>You don't work with me.</strong> You keep selling around everything else, or you hire again without a process. You've tried that once, and in your words, "There wasn't a good process. So it was never going to work."</li>
+</ul></section>
+<section><h2>How other founders weigh up a decision like this</h2>
+<p><strong>Everything in business is a weigh-up of risk.</strong> Most founders I work with end up weighing what something could return against what it could cost. Set against £300,000 a year in stalled deals, £4,500 is less than 2% of it, and the most anyone puts down before trying it is £500.</p>
+<p><strong>There's always other stuff going on.</strong> The question founders ask is what they could spend their time on that would give a bigger return than hundreds of thousands of pounds of deals stuck at procurement. Jeff Bezos and Elon Musk have the same hours in the day as the rest of us. They just spend them on the thing most likely to give them the biggest upside.</p>
+<p><strong>Waiting to see if a deal comes unstuck on its own.</strong> It might, or it might not. Either way, it doesn't fix why the deals got stuck in the first place, so the next ones get stuck the same way. Waiting just feels better.</p>
+<p><strong>Trying it before trusting it.</strong> You said paying before you've tried it would be like "committing to buy a car without a test drive", so the first step is the test drive: a £500 deposit, the workshop and a first go at your stalled deals, before you pay the rest.</p></section>
+<section><h2>What you get, so the deals on the cusp become projects</h2>
+<ul>
+<li><strong>Your sales process, mapped out of your head.</strong> We spend one workshop on the problems you solve, what makes a company call you, the objections and what clients try before they come to you. Within a couple of weeks I present back a process from first contact to signed project that someone with no human factors background could follow.</li>
+<li><strong>Your stalled deals workshopped with you from the first month.</strong> We go through the deals on the cusp, the manufacturer and the lower stakes names, and work out how to bring each one back to the table with something new.</li>
+<li><strong>A one-page business case your champions can take to their leadership.</strong> It reads like an internal memo, so a CFO or a head of procurement can see in 30 seconds what it costs them not to act, which means your contact isn't battling procurement on her own.</li>
+<li><strong>Proposals that sell when you're not in the room.</strong> A CFO who doesn't know what human factors is can see why they should act now, and why with you.</li>
+<li><strong>Prospecting from public data.</strong> We use things like FDA approvals to find the companies most likely to have the problem right now, with a first message that gives them something of value, the way Talk Human already does. You've already seen the first run: ten device makers with a use-related recall in the last 12 months, the people to write to, and a message for each, ready to send.</li>
+<li><strong>Your HubSpot emails and follow-ups rewritten in your voice</strong>, ready to load, so you get to drive the Ferrari you pay £600 a month for without losing a weekend to it.</li>
+</ul></section>
+<section><h2>How little this asks of you, around New York and the baby</h2>
+<ul>
+<li>Your time: 90 minutes for the workshop in the week of 5 January, then a call where I present your process back, then you record your calls and send them to me as you go.</li>
+<li>I stop the clock over Christmas and while the baby arrives. I keep supporting you through those weeks if you need me, and you don't pay for that time.</li>
+<li>Six one-to-one sessions across the three months.</li>
+<li>Unlimited call reviews.</li>
+<li>The Sync Selling app.</li>
+<li>Two group coaching calls each week.</li>
+<li>Unlimited questions by email or WhatsApp, answered by voice note or Loom video.</li>
+</ul></section>
+<section><h2>Why you'd actually use the group calls</h2>
+<p>Most people don't like group calls, because they aren't specific and they aren't tailored to their business. Ours are a small room of founders from a select few industries, mainly service-based consultative work or SaaS. Every session is tailored, and there's constant networking and cross-sell.</p>
+<p>Every week I also share the AI skills I use in my own business, like the copywriter that takes a podcast and turns it into a weekly newsletter.</p></section>
+<section><h2>Your own sales coach, inside Copilot</h2>
+<div class="app-mock" role="img" aria-label="An example of the Sync Selling app: a call reviewed, then the next step suggested">
+<div class="app-bar"><span class="app-ring"></span><b>Sync Intel</b><span>the app behind Sync Selling</span></div>
+<div class="app-body">
+<div class="app-you">Here's the recording of today's call with a medical device prospect. How did I do, and what should happen next?</div>
+<div class="app-card">
+<p class="app-label">Your call, reviewed</p>
+<p class="app-row done">You got the problem in their own words.</p>
+<p class="app-row done">You asked what happens if they skip the testing.</p>
+<p class="app-row">Next time, ask who else has to approve it, and offer to write the business case with her.</p>
+</div>
+<div class="app-card">
+<p class="app-label">Deal risk</p>
+<p class="app-sec">Procurement hasn't been mentioned yet</p><p class="app-line"></p><p class="app-line short"></p>
+<p class="app-sec">Suggested next step</p><p class="app-line"></p>
+<div class="app-btns"><span class="app-btn">Edit</span><span class="app-btn solid">Copy</span></div>
+</div>
+</div>
+</div>
+
+<p class="app-caption">A made-up example to show you what the app does.</p>
+
+<p>It's trained on the sales process we build together and on my method, so what it tells you is about your buyers and your deals. You use it in our app or in your own Copilot, and it can read your deals from HubSpot through Copilot too.</p>
+<ul>
+<li><strong>Your calls, reviewed.</strong> It gives you feedback the way I would: what landed, what you missed and the questions you should have asked.</li>
+<li><strong>The business case and proposal writer.</strong> Give it the recording of a call and it writes the one-page business case or the proposal, like this one, for you to change and send.</li>
+</ul></section>
+<section><h2>What Maddy, and the team I built at Vohkus, found</h2>
+<p><strong>Maddy Cooper at Flourish</strong> sells an AI platform for marketing compliance into large regulated brands, with around eleven decision makers on a deal. She'd signed up to sales programmes before, had to fight for refunds, and didn't trust them. In her words: "You get so many more yeses within the calls. That's why it's really sped up both our conversion rate and also the speed of the sales cycle."</p>
+<p><div class="video"><wistia-player media-id="he7abom3nb" aspect="1.7777777777777777"></wistia-player></div></p>
+<p><strong>The team I built at Vohkus</strong> came straight out of university with no sales experience and no technology experience, selling complex technology. They followed a process that made it easy for buyers to buy, and went from £0 to £1.2 million a month in less than 10 months.</p>
+<p><div class="video"><wistia-player media-id="h4akkgj8si" aspect="1.7777777777777777"></wistia-player></div></p>
+<div class="review"><div class="stars" role="img" aria-label="Five stars"></div><p>"As a founder selling a specialised and high-value B2B service, I need to be able to get into the details of someone's business, use my knowledge and have a proper conversation. Joe helped me build a process that makes that expertise a central part of how I sell."</p><p class="who">Matěj O., MORPH</p></div>
+
+<p><a href="https://maps.google.com/?cid=8964146771067426333">Read all five five-star reviews on Google</a></p></section>
+<section><h2>What it costs Formara to try it first</h2>
+<ul>
+<li>Everything above is £9,000. The Black Friday price is £4,500.</li>
+<li>You start with a £500 deposit, which holds your workshop in the week of 5 January.</li>
+<li>After the workshop and the first look at your deals, you pay the £4,000 balance only if you're happy to carry on.</li>
+<li>If we workshop your deals and you see no movement on any of them in the first 30 days, you can stop and get a full refund.</li>
+<li>You said the council's grant could pay half of the £4,500 back to you later. The company details you need for it are coming in a separate email.</li>
+<li>On your own figures, one project at your £40,000 median covers the £4,500 nearly nine times over.</li>
+</ul></section>
+<section><h2>Your two choices for Monday at 5</h2>
+<p class="tick"> <strong>Take the test drive:</strong> £500 to hold your workshop in the week of 5 January, and the balance only if you're happy after it.</p>
+<p class="tick"> <strong>Park it</strong>, and the deals on the cusp, the manufacturer and Friday's validation study carry on the way they are.</p>
+<p>We'll make it a quick yes or no at 5pm on Monday. The deposit link is in my email and it stays open, so there's no need to use it before we speak.</p>
+<p>Joe Milnes</p></section><footer>Revitk Ltd</footer></main></body></html>
